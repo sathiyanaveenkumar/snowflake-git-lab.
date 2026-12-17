@@ -1,1 +1,1 @@
-# snowflake-git-lab.
+#Snowflake Git Workspace authentication test. snowflake-git-lab.
